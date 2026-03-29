@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Event Hub</title>
+</head>
+<header>
+    <h1>Event Hub</h1>
+<nav>
+    <ul>
+<li><a href="#upcoming-events">Upcoming Events</a></li>
+    <li><a href="#past-events">Past Events</a></li>
+    </ul>
+</nav>
+</header>
+<main>
+    <section id="upcoming-events">
+        <h2>Upcoming Events</h2>
+        <article>
+            <h3>upcoming events 1</h3>
+<p>06/10/2027</P>
+</article>
+
+<article>
+    <h3>upcoming events 2</h3>
+    <p>description about events</P>
+    </article>
+    </section>
+
+</section>
+<section id="past-events">
+    <h2>Past Events</h2>
+    <article>
+        <h3>l don't know either</h3>
+        <p>l don't know l say something to description just fill the blank</p>
+   <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event1.jpg" alt="njnhgyob">
+   </article>
+   <article>
+       <h3>passed event 2</h3>
+       <p>description</p>
+
+   <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg" alt="hvjgvuguk">
+   </article>
+   </section>
+   </main>
+<body>
+
+</body>
+
+</html>
